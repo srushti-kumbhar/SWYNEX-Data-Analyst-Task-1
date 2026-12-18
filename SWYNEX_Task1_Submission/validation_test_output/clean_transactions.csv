@@ -1,0 +1,2 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned,sales_amount
+TEST-001,2026-12-01,North,Office,2,10.0,6.0,0,20.0

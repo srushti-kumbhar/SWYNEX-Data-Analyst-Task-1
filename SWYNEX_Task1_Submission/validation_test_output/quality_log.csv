@@ -1,0 +1,12 @@
+metric,value,notes
+input_rows,3,Rows read from supplied raw CSV
+exact_duplicate_rows_removed,0,Kept first copy of each exact duplicate row
+rows_after_exact_deduplication,3,Input rows minus exact duplicate rows
+invalid_date_rows_after_deduplication,1,Strict YYYY-MM-DD parse failed
+missing_unit_price_rows_after_deduplication,1,unit_price is null
+conflicting_order_id_rows,0,Repeated order_id with non-identical records; quarantined if present
+quarantined_rows,2,"Union of invalid date, missing price, and conflicting ID rows"
+accepted_clean_rows,1,Rows retained in clean output
+returned_rows_in_clean_output,0,Retained but sales_amount set to 0
+non_returned_rows_in_clean_output,1,sales_amount = quantity × unit_price
+reconciliation_check,0,Must equal 0

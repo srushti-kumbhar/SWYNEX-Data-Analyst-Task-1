@@ -1,0 +1,9 @@
+SWYNEX TASK 1 – VALIDATION EXECUTION LOG
+========================================
+T01 normal input: PASS – Input=525; exact duplicates removed=25; after dedup=500; invalid dates=10; missing prices=8; quarantined=17; accepted=483; reconciliation difference=0.
+
+T02 missing input: PASS: FileNotFoundError: Input file not found: /mnt/data/SWYNEX_Task1_Submission/does_not_exist.csv
+
+T03 constraint violation: Input=3; accepted=1; quarantined=2; reasons=invalid_date, missing_unit_price.
+
+All tests were executed locally against the supplied practice CSV or clearly labeled synthetic test data.

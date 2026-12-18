@@ -1,0 +1,9 @@
+{
+  "clean_rows": 483,
+  "quarantined_rows": 17,
+  "clean_has_null_date": 0,
+  "clean_has_null_unit_price": 0,
+  "clean_duplicate_order_ids": 0,
+  "all_sales_amounts_match_rule": true,
+  "reconciliation_difference": 0
+}
